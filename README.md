@@ -1,6 +1,6 @@
 # milk, inc: versões de teste
 
-Jogo de fazenda leiteira em primeira pessoa, ainda em desenvolvimento. Para Windows e Mac, sozinho ou com até 4 amigos.
+Jogo de fazenda leiteira em primeira pessoa, ainda em desenvolvimento. Para Windows e Mac, sozinho ou em grupo de até 4 pessoas.
 
 **[Baixar a versão mais nova](https://github.com/Rex-Dog/milk-inc-testes/releases/latest)**: no Windows, pegue `milk-inc-v….zip`; no Mac, `milk-inc-v…-mac.zip`.
 
@@ -20,7 +20,7 @@ Algo deu errado ou incomodou? Tecle **F8** no jogo (Fn + F8 no MacBook), guarde 
 
 ---
 
-**English:** test builds of a first-person dairy farm game, for Windows and Mac (experimental), solo or with up to 4 friends.
+**English:** test builds of a first-person dairy farm game, for Windows and Mac (experimental), solo or in groups of up to 4.
 [Download the latest version](https://github.com/Rex-Dog/milk-inc-testes/releases/latest), extract the whole zip and open `milk-inc.exe`.
 On a Mac, get the `-mac.zip`, open the game once, then allow it in System Settings > Privacy & Security > "Open Anyway".
 Everyone needs the same version to play together. Press **F8** in the game to report a problem.
